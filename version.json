@@ -1,7 +1,7 @@
 {
-    "code":  8,
-    "name":  "3.7.1",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.7.1/MiroDrive.apk",
-    "sha256":  "38d4604499f4b94209553a40dd2a783f9b2eeb5234817eb4b347c9bdcb524a64",
+    "code":  9,
+    "name":  "3.7.2",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.7.2/MiroDrive.apk",
+    "sha256":  "ccd78ff08aed5c58b3b08b9063d763ba5ac754a4d0382484f28a048c704d6b3d",
     "notes":  "بعد ما تغيّر اللغة بتضل بالإعدادات"
 }
