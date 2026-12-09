@@ -1,7 +1,7 @@
 {
-    "code":  12,
-    "name":  "3.9.1",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.9.1/MiroDrive.apk",
-    "sha256":  "f96c56c63ac592179c069536003bcae2357b55c06acadc34f966b532c64fb5c1",
-    "notes":  "السرعة من 0، السيارة بتتحرك بس وقت تمشي، عدادات أعرض، رقم الغيار، شريط تحميل للتحديث، تصليح البنزين، الساعة عاليمين"
+    "code":  13,
+    "name":  "3.9.2",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.9.2/MiroDrive.apk",
+    "sha256":  "58d7679d60d5e6a83bff65c98673d65d5d86c373a87266b1e5b39b9694af6a61",
+    "notes":  "تكبير أزرار وخط كل صفحات الإعدادات"
 }
