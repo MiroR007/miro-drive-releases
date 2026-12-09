@@ -1,7 +1,7 @@
 {
-    "code":  13,
-    "name":  "3.9.2",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.9.2/MiroDrive.apk",
-    "sha256":  "58d7679d60d5e6a83bff65c98673d65d5d86c373a87266b1e5b39b9694af6a61",
-    "notes":  "تكبير أزرار وخط كل صفحات الإعدادات"
+    "code":  14,
+    "name":  "3.9.3",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.9.3/MiroDrive.apk",
+    "sha256":  "89ba205add9ab20603fa03046595c761b22ac0edb44d68d93df1e24bf72cf5be",
+    "notes":  "البنزين على اليمين، مسافة تحت الشريط، زر ECO/SPORT، تجربة شاشة البداية بتنسكر بكبسة"
 }
