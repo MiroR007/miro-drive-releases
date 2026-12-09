@@ -1,7 +1,7 @@
 {
-    "code":  10,
-    "name":  "3.8",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.8/MiroDrive.apk",
-    "sha256":  "0b75d1be6bad98dc74c3c8a9cfd8bb9a9b52b56ab527092759c14e6cad743799",
-    "notes":  "صوت ناعم متل نقطة مي لما تكبس (بتقدر تطفيه من الإعدادات ← الصوت)"
+    "code":  11,
+    "name":  "3.9",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.9/MiroDrive.apk",
+    "sha256":  "c931e7bdfda2957b76e9e284aa403e9ab834e33e69dd33f032c51511340bf9fe",
+    "notes":  ""
 }
