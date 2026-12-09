@@ -1,7 +1,7 @@
 {
-    "code":  14,
-    "name":  "3.9.3",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.9.3/MiroDrive.apk",
-    "sha256":  "89ba205add9ab20603fa03046595c761b22ac0edb44d68d93df1e24bf72cf5be",
-    "notes":  "البنزين على اليمين، مسافة تحت الشريط، زر ECO/SPORT، تجربة شاشة البداية بتنسكر بكبسة"
+    "code":  15,
+    "name":  "3.10",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.10/MiroDrive.apk",
+    "sha256":  "229867a5668f5e7458c2a226dcbafea4664e42b8cb1c94bcb23e52697de0ec15",
+    "notes":  "حد السرعة من الـ GPS (بيطلع بس على تابلت فيه GPS)"
 }
