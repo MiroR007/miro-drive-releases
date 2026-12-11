@@ -1,12 +1,12 @@
 {
-    "code":  18,
-    "name":  "3.13",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.13/MiroDrive.apk",
-    "sha256":  "abd9f0bb6e807b100b7aef439583d1b164420da170d14ae42f423e88030e23b2",
-    "notes":  "• واجهة رئيسية جديدة «خريطة»: لوحة السيارة على اليسار (السرعة، P R N D، البطارية)، وخريطة كبيرة مع بحث عن وجهة، ومشغّل موسيقى صغير\n• بالإعدادات صار في صور مصغّرة لكل واجهة، منشان تعرف شكلها قبل ما تختار\n• الخريطة بدها إنترنت، والبحث بيفتح Google Maps للملاحة",
+    "code":  19,
+    "name":  "3.14",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.14/MiroDrive.apk",
+    "sha256":  "e42b5dcab20739e6faaf59aa63c0065d6f8e77a73fbea5c242262c1c6851e125",
+    "notes":  "• لون الواجهة رجع يمشي متل ما بتختارو بالإعدادات. بس أيقونات فوق (بلوتوث، واي فاي، الموبايل، OBD) بتصير خضرا لما تكون موصولة، و«اللون حسب السرعة» صار يلوّن رقم السرعة بس\n• خزان البنزين: إذا سيارتك ما بتعطي مستوى البنزين، اضغط «مليان» بعد ما تعبّي (من الإعدادات ← السيارة، أو اضغط على البنزين)، والبرنامج بيحسب الباقي من الكيلومترات والاستهلاك",
     "notes_i18n":  {
-                       "ar":  "• واجهة رئيسية جديدة «خريطة»: لوحة السيارة على اليسار (السرعة، P R N D، البطارية)، وخريطة كبيرة مع بحث عن وجهة، ومشغّل موسيقى صغير\n• بالإعدادات صار في صور مصغّرة لكل واجهة، منشان تعرف شكلها قبل ما تختار\n• الخريطة بدها إنترنت، والبحث بيفتح Google Maps للملاحة",
-                       "en":  "• New home layout \"Map\": car panel on the left (speed, P R N D, battery), big map with destination search, mini music player\n• Settings now show a small preview of every layout before you pick it\n• The map needs internet; search opens Google Maps for navigation",
-                       "de":  "• Neue Startseite «Karte»: Fahrzeug links (Tempo, P R N D, Batterie), große Karte mit Zielsuche, kleiner Musik-Player\n• In den Einstellungen siehst du jetzt eine kleine Vorschau jeder Startseite\n• Die Karte braucht Internet; die Suche öffnet Google Maps zur Navigation"
+                       "ar":  "• لون الواجهة رجع يمشي متل ما بتختارو بالإعدادات. بس أيقونات فوق (بلوتوث، واي فاي، الموبايل، OBD) بتصير خضرا لما تكون موصولة، و«اللون حسب السرعة» صار يلوّن رقم السرعة بس\n• خزان البنزين: إذا سيارتك ما بتعطي مستوى البنزين، اضغط «مليان» بعد ما تعبّي (من الإعدادات ← السيارة، أو اضغط على البنزين)، والبرنامج بيحسب الباقي من الكيلومترات والاستهلاك",
+                       "en":  "• The theme colour follows your choice in Settings again. Only the top icons (Bluetooth, Wi-Fi, phone, OBD) turn green when connected, and \"colour by speed\" now colours only the speed number\n• Fuel tank: if your car does not report the fuel level, press \"Full\" after filling up (Settings → Car, or tap the fuel gauge); the app estimates the rest from km and consumption",
+                       "de":  "• Die Farbe der Oberfläche folgt wieder deiner Wahl in den Einstellungen. Nur die Symbole oben (Bluetooth, WLAN, Handy, OBD) werden grün, wenn verbunden; «Farbe nach Tempo» färbt nur noch die Geschwindigkeit\n• Tank: Meldet dein Auto den Tankstand nicht, drücke nach dem Tanken «Voll» (Einstellungen → Fahrzeug oder auf die Tankanzeige tippen); die App schätzt den Rest aus km und Verbrauch"
                    }
 }
