@@ -1,12 +1,12 @@
 {
-    "code":  19,
-    "name":  "3.14",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.14/MiroDrive.apk",
-    "sha256":  "e42b5dcab20739e6faaf59aa63c0065d6f8e77a73fbea5c242262c1c6851e125",
-    "notes":  "• لون الواجهة رجع يمشي متل ما بتختارو بالإعدادات. بس أيقونات فوق (بلوتوث، واي فاي، الموبايل، OBD) بتصير خضرا لما تكون موصولة، و«اللون حسب السرعة» صار يلوّن رقم السرعة بس\n• خزان البنزين: إذا سيارتك ما بتعطي مستوى البنزين، اضغط «مليان» بعد ما تعبّي (من الإعدادات ← السيارة، أو اضغط على البنزين)، والبرنامج بيحسب الباقي من الكيلومترات والاستهلاك",
+    "code":  20,
+    "name":  "3.15",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.15/MiroDrive.apk",
+    "sha256":  "af7aa0f2d4c32fad6e6e37282fe1bac56e62ac52fbfd494266b73c7d884075f0",
+    "notes":  "• تصليح مهم: نسخة 3.14 كان فيها غلط بيوقف أجزاء من البرنامج وقت التشغيل\n• واجهة «خريطة»: الشريط فوق ما عاد فيه تداخل، وشلنا رقم السيارة منو لأنو موجود على صورة السيارة",
     "notes_i18n":  {
-                       "ar":  "• لون الواجهة رجع يمشي متل ما بتختارو بالإعدادات. بس أيقونات فوق (بلوتوث، واي فاي، الموبايل، OBD) بتصير خضرا لما تكون موصولة، و«اللون حسب السرعة» صار يلوّن رقم السرعة بس\n• خزان البنزين: إذا سيارتك ما بتعطي مستوى البنزين، اضغط «مليان» بعد ما تعبّي (من الإعدادات ← السيارة، أو اضغط على البنزين)، والبرنامج بيحسب الباقي من الكيلومترات والاستهلاك",
-                       "en":  "• The theme colour follows your choice in Settings again. Only the top icons (Bluetooth, Wi-Fi, phone, OBD) turn green when connected, and \"colour by speed\" now colours only the speed number\n• Fuel tank: if your car does not report the fuel level, press \"Full\" after filling up (Settings → Car, or tap the fuel gauge); the app estimates the rest from km and consumption",
-                       "de":  "• Die Farbe der Oberfläche folgt wieder deiner Wahl in den Einstellungen. Nur die Symbole oben (Bluetooth, WLAN, Handy, OBD) werden grün, wenn verbunden; «Farbe nach Tempo» färbt nur noch die Geschwindigkeit\n• Tank: Meldet dein Auto den Tankstand nicht, drücke nach dem Tanken «Voll» (Einstellungen → Fahrzeug oder auf die Tankanzeige tippen); die App schätzt den Rest aus km und Verbrauch"
+                       "ar":  "• تصليح مهم: نسخة 3.14 كان فيها غلط بيوقف أجزاء من البرنامج وقت التشغيل\n• واجهة «خريطة»: الشريط فوق ما عاد فيه تداخل، وشلنا رقم السيارة منو لأنو موجود على صورة السيارة",
+                       "en":  "• Important fix: version 3.14 had an error that stopped parts of the app at start-up\n• \"Map\" layout: the top bar no longer overlaps, and the plate number was removed there (it is on the car photo)",
+                       "de":  "• Wichtige Korrektur: In Version 3.14 blieben beim Start Teile der App hängen\n• Startseite «Karte»: Die obere Leiste überlappt nicht mehr, das Kennzeichen wurde dort entfernt (es steht schon auf dem Autobild)"
                    }
 }
