@@ -1,12 +1,12 @@
 {
-    "code":  17,
-    "name":  "3.12",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.12/MiroDrive.apk",
-    "sha256":  "bf3243f160f793555313d87f43f000a509a212443e7a56e827cee22ac141570d",
-    "notes":  "• الأيقونات فوق (بلوتوث، واي فاي، الموبايل، OBD) بتصير خضرا لما تكون موصولة\n• نقطة حمرا على زر الإعدادات لما يكون في تحديث، ومعها شو الجديد\n• شاشة بنص الشاشة وقت تحميل وتركيب التحديث\n• بعد كل تحديث بيطلعلك شو الجديد بلغة البرنامج\n• أيقونة جديدة للبرنامج",
+    "code":  18,
+    "name":  "3.13",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.13/MiroDrive.apk",
+    "sha256":  "abd9f0bb6e807b100b7aef439583d1b164420da170d14ae42f423e88030e23b2",
+    "notes":  "• واجهة رئيسية جديدة «خريطة»: لوحة السيارة على اليسار (السرعة، P R N D، البطارية)، وخريطة كبيرة مع بحث عن وجهة، ومشغّل موسيقى صغير\n• بالإعدادات صار في صور مصغّرة لكل واجهة، منشان تعرف شكلها قبل ما تختار\n• الخريطة بدها إنترنت، والبحث بيفتح Google Maps للملاحة",
     "notes_i18n":  {
-                       "ar":  "• الأيقونات فوق (بلوتوث، واي فاي، الموبايل، OBD) بتصير خضرا لما تكون موصولة\n• نقطة حمرا على زر الإعدادات لما يكون في تحديث، ومعها شو الجديد\n• شاشة بنص الشاشة وقت تحميل وتركيب التحديث\n• بعد كل تحديث بيطلعلك شو الجديد بلغة البرنامج\n• أيقونة جديدة للبرنامج",
-                       "en":  "• Top icons (Bluetooth, Wi-Fi, phone, OBD) turn green when connected\n• Red dot on the Settings button when an update is available, with what\u0027s new\n• Big centred screen while an update downloads and installs\n• After every update you see what\u0027s new in the app language\n• New app icon",
-                       "de":  "• Symbole oben (Bluetooth, WLAN, Handy, OBD) werden grün, wenn verbunden\n• Roter Punkt am Einstellungen-Knopf, wenn ein Update da ist, mit den Neuerungen\n• Großer Hinweis in der Bildschirmmitte beim Laden und Installieren\n• Nach jedem Update siehst du die Neuerungen in der App-Sprache\n• Neues App-Symbol"
+                       "ar":  "• واجهة رئيسية جديدة «خريطة»: لوحة السيارة على اليسار (السرعة، P R N D، البطارية)، وخريطة كبيرة مع بحث عن وجهة، ومشغّل موسيقى صغير\n• بالإعدادات صار في صور مصغّرة لكل واجهة، منشان تعرف شكلها قبل ما تختار\n• الخريطة بدها إنترنت، والبحث بيفتح Google Maps للملاحة",
+                       "en":  "• New home layout \"Map\": car panel on the left (speed, P R N D, battery), big map with destination search, mini music player\n• Settings now show a small preview of every layout before you pick it\n• The map needs internet; search opens Google Maps for navigation",
+                       "de":  "• Neue Startseite «Karte»: Fahrzeug links (Tempo, P R N D, Batterie), große Karte mit Zielsuche, kleiner Musik-Player\n• In den Einstellungen siehst du jetzt eine kleine Vorschau jeder Startseite\n• Die Karte braucht Internet; die Suche öffnet Google Maps zur Navigation"
                    }
 }
