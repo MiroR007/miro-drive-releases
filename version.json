@@ -1,7 +1,7 @@
 {
-    "code":  15,
-    "name":  "3.10",
-    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.10/MiroDrive.apk",
-    "sha256":  "229867a5668f5e7458c2a226dcbafea4664e42b8cb1c94bcb23e52697de0ec15",
-    "notes":  "حد السرعة من الـ GPS (بيطلع بس على تابلت فيه GPS)"
+    "code":  16,
+    "name":  "3.11",
+    "apk":  "https://github.com/MiroR007/miro-drive-releases/releases/download/v3.11/MiroDrive.apk",
+    "sha256":  "a4d9c4382bb897fa9da845883ad0fd7e96b7f75536eb7e92c189c808c2df45a5",
+    "notes":  "• لما تنطفي السيارة بيوقف OBD وبيوفّر البطارية\n• كشف تشغيل السيارة صار من الكبل مش من الشحن\n• إعداد الغيار: أوتوماتيك / عادي / إخفاء\n• البنزين بيكتب غير مدعوم إذا السيارة ما بتبعتو"
 }
